@@ -1,0 +1,7 @@
+# What an install of the package does not need, kept out of its archives (the zip Composer downloads from GitHub for a
+# tag, git archive, composer archive): the tests, their configuration and the CI workflow.
+/.gitattributes export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/phpunit.xml.dist export-ignore
+/tests export-ignore

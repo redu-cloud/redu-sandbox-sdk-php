@@ -1,0 +1,46 @@
+{
+    "name": "redu-cloud/sandbox-sdk",
+    "description": "PHP client for the redu.cloud API: sandboxes, isolated machines for running commands.",
+    "type": "library",
+    "keywords": ["redu", "redu.cloud", "sandbox", "sandboxes", "sdk", "api", "cloud", "agents"],
+    "homepage": "https://redu.cloud",
+    "license": "Apache-2.0",
+    "authors": [
+        {
+            "name": "redu.cloud",
+            "email": "support@redu.cloud"
+        }
+    ],
+    "support": {
+        "email": "support@redu.cloud",
+        "source": "https://github.com/redu-cloud/redu-sandbox-sdk-php",
+        "docs": "https://docs.redu.cloud/Services/sandboxes"
+    },
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Redu\\Sandbox\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Redu\\Sandbox\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.2.0"
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
